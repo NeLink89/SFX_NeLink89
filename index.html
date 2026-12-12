@@ -12,27 +12,11 @@
 
 <body>
   <section class="container">
-         <div class="listmp3" style="opacity: 0;transform: translateY(-50px);">
-          <a href="" data-src="tetris">TETRIS</a>
-          <a href="" data-src="carrera">CARRERA</a>
-          <a href="" data-src="circus">CIRCUS</a>
-          <a href="" data-src="kahoot">KAHOOT</a>
-          <a href="" data-src="star_theme">STAR POWER</a>
-          <a href="" data-src="Mario_Party">MARIO PARTY</a>
-          <a href="" data-src="sonriele">DY</a>
-          <a href="" data-src="jeopardy">ESPERAR</a>
-        </div>
     <header>
         <div class="cont_header">
           <div class="cont_bar_vol">
-            <!-- <button class="btn-effects" onclick="pause()"></button> -->
-            <span style="margin-left:20px;">Volumen:    </span>
+            <span>Volumen:    </span>
             <input class="bar_vol" type="range" min="0" max="1" value="1" step="0.01" id="bar_vol1">
-          </div>
-          <div class="cont_audio">            
-            <label class="lblaudio"><a class="link_audio" href="#tetris">TETRIS</a></label>
-            <button class="btn-effects" onclick="stopAudio()"></button>
-            <audio controls loop src="audios/music/tetris.mp3"></audio>
           </div>
         </div>
     </header>
@@ -134,144 +118,10 @@
         <button class="btnEffect violet" onclick="play('final5')">FINAL5</button>
         <button class="btnEffect red" onclick="play('flashinform')">FLASH</button>
         <button class="btnEffect yellow" onclick="play('rey_leon')">REY LEON</button>
-		
+        <button class="btnEffect yellow" onclick="play('bells')">CASCABEL</button>       
 
-<!--    <button class="btnEffect sky" onclick="play('DY_dame')">DAME UNA SONRISA</button>
-        <button class="btnEffect sky" onclick="play('DY_repeat')">R_SONRÍELE</button>
-        <button class="btnEffect sky" onclick="play('DY_sonriele')">SONRÍELE</button>
--->
-
-      </section>
-        <!-- <button class="btnEffect" onclick="play('music/tetris')"></button> -->
-      <section class="content-main section2 hidden">
-          <button class="btnEffect red" onclick="play('redobles')">REDOBLES</button>
-          <button class="btnEffect blue" onclick="play('platillo')">PLATILLO</button>
-          <button class="btnEffect green" onclick="play('fanfarria')">FANFARRIA</button>
-          <button class="btnEffect green" onclick="play('vive_tu_alegria')">ALEGRÍA</button>
-          <button class="btnEffect green" onclick="play('ta_da')">TA DA</button>
-          <button class="btnEffect green" onclick="play('celebration')">CELEBRACIÓN</button>
-          <button class="btnEffect green" onclick="play('correcta')">CORRECTA</button>
-          <button class="btnEffect green" onclick="play('correcta2')">CORRECTA2</button>
-          <button class="btnEffect green" onclick="play('correcta3')">CORRECTA3</button>
-          <button class="btnEffect green" onclick="play('correcta4')">CORRECTA4</button>
-          <button class="btnEffect green" onclick="play('mario_victory')">VICTORIA</button>
-          <button class="btnEffect green" onclick="play('claps1')">APLAUSOS</button>
-          <button class="btnEffect green" onclick="play('claps2')">APLAUSOS2</button>
-          <button class="btnEffect green" onclick="play('claps3')">APLAUSOS3</button>
-          <button class="btnEffect green" onclick="play('aplauso')">APLAUSO</button>     
-          <button class="btnEffect green" onclick="play('firework')">COHETES</button>
-          <button class="btnEffect green" onclick="play('woow')">WOOW</button>
-          <button class="btnEffect green" onclick="play('aww')">AWW</button>
-          <button class="btnEffect green" onclick="play('uhhh')">UHHH</button>
-		  <button class="btnEffect yellow" onclick="play('kids')">NIÑOS</button>		  
-
-          <button class="btnEffect red" onclick="play('incorrecta')">INCORRECTA</button>
-          <button class="btnEffect red" onclick="play('incorrecta2')">INCORRECTA2</button>
-          <button class="btnEffect red" onclick="play('game_over')">GAME OVER</button>
-          <button class="btnEffect red" onclick="play('mario_fail')">MARIO FAIL</button>
-		  <button class="btnEffect red" onclick="play('bob_fail')">BOB FAIL</button>
-          <button class="btnEffect red" onclick="play('oh_no')">OH NO</button>
-
-
-          <button class="btnEffect red" onclick="play('drums')">TAMBOR</button>
-          <button class="btnEffect red" onclick="play('cuak')">CUAK</button>
-          <button class="btnEffect red" onclick="play('cartoon1')">???</button>
-          <button class="btnEffect red" onclick="play('cri_cri')">GRILLO</button>
-          <button class="btnEffect red" onclick="play('mas_tarde')">8 HORAS</button>
-          <button class="btnEffect red" onclick="play('sorpresa')">SORPRESA</button>
-          <button class="btnEffect red" onclick="play('asombro')">ASOMBRO</button>
-		  <button class="btnEffect red" onclick="play('Whoosh')">WHOOSH</button>
-		  <button class="btnEffect violet" onclick="play('magic')">MAGIC</button>
-		  <button class="btnEffect gray" onclick="play('snap')">SNAP</button>
-		  <button class="btnEffect green" onclick="play('ding')">DING</button>
-
-          <button class="btnEffect red" onclick="play('abucheo')">ABUCHEO</button>
-          <button class="btnEffect red" onclick="play('triste')">TRISTE</button>
-          <button class="btnEffect red" onclick="play('pinpin')">TRISTE2</button>
-          <button class="btnEffect red" onclick="play('sad_trombone')">FAIL</button>
-          <button class="btnEffect red" onclick="play('titanic_flauta')">TITANIC FAIL</button>
-          <button class="btnEffect red" onclick="play('sad_violin')">VIOLÍN</button>
-          <button class="btnEffect red" onclick="play('chavo_sad')">CHAVO SAD</button>
-          <button class="btnEffect red" onclick="play('sad_meow')">MEOW SAD</button>
-          <button class="btnEffect yellow" onclick="play('risa')">RISA</button>
-          <button class="btnEffect yellow" onclick="play('patan')">PATÁN</button>
-          <button class="btnEffect yellow" onclick="play('minion')">MINION</button>
-
-          <button class="btnEffect violet" onclick="play('suspenso')">SUSPENSO</button>
-          <button class="btnEffect black" onclick="play('illuminati')">EXTRAÑO</button>
-          <button class="btnEffect yellow" onclick="play('mcultural')">MOMENTO CULTURAL</button>
-          <button class="btnEffect yellow" onclick="play('mozart')">MOZART</button>
-      </section>
-      <section class="content-main section3 hidden">
-        <button class="btnEffect blue" onclick="play('qqsm')">CONCURSO</button>
-        <button class="btnEffect sky" onclick="play('crono')">TIEMPO</button>
-        <button class="btnEffect yellow" onclick="play('sorteo')">SORTEO</button>
-        <button class="btnEffect blue" onclick="play('mario_cuenta')">CONTEO</button>
-        <button class="btnEffect blue" onclick="play('reloj')">RELOJ</button>
-        <button class="btnEffect yellow" onclick="play('mario_jump')">MARIO JUMP</button>
-        <button class="btnEffect black" onclick="play('shh')">SHHH</button>
-        <button class="btnEffect black" onclick="play('bad_child')">BAD CHILD</button>
-        <button class="btnEffect black" onclick="play('disparo')">DISPARO</button>
-        <button class="btnEffect green" onclick="play('golpe')">GOLPE</button>
-		<button class="btnEffect red" onclick="play('fah')">FAAAH</button>
-		<button class="btnEffect red" onclick="play('vine_boom')">VINE BOOM</button>
-
-        <button class="btnEffect green" onclick="play('slip')">RESBALÓN</button>
-        <button class="btnEffect blue" onclick="play('correr')">CORRER</button>
-        <button class="btnEffect blue" onclick="play('cartoon2')">PARAR</button>
-        <button class="btnEffect black" onclick="play('latigo')">LÁTIGO</button>
-        <button class="btnEffect gray" onclick="play('teclas')">TECLAS</button>
-        <button class="btnEffect yellow" onclick="play('campana')">CAMPANA</button>
-		<button class="btnEffect green" onclick="play('silbato')">SILBATO</button>
-        <button class="btnEffect gray" onclick="play('chirrido')">CHIRRIDO</button>
-        <button class="btnEffect red" onclick="play('idea')">IDEA</button>
-        <button class="btnEffect gray" onclick="play('batman')">BATMAN</button>
-        <button class="btnEffect red" onclick="play('alarma')">ALARMA</button>
-
-        <button class="btnEffect yellow" onclick="play('spidey_meme')">SPIDEY</button>
-        <button class="btnEffect yellow" onclick="play('espartanos')">ESPARTANOS</button>
-        <button class="btnEffect yellow" onclick="play('rocky')">ROCKY</button>
-        <button class="btnEffect red" onclick="play('psycho')">PSYCHO</button>
-        <button class="btnEffect green" onclick="play('camera')">CÁMARA</button>
-      </section>
-      <section class="content-main section4 hidden">
-        <button class="btnEffect red" onclick="play('jingle')">JINGLE</button>
-        <button class="btnEffect green" onclick="play('creditos')">CRÉDITOS</button>
-        <button class="btnEffect violet" onclick="play('final1')">FINAL1</button>
-        <button class="btnEffect violet" onclick="play('final2')">FINAL2</button>
-        <button class="btnEffect violet" onclick="play('final4')">FINAL4</button>
-        <button class="btnEffect violet" onclick="play('final5')">FINAL5</button>
-        <button class="btnEffect red" onclick="play('flashinform')">FLASH</button>
-        <button class="btnEffect yellow" onclick="play('rey_leon')">REY LEON</button>
-      </section>
-      <section class="content-main section5 hidden">
-        <button class="btnEffect red" onclick="play('No_te_vayas')">NO TE VAYAS</button>
-        <button class="btnEffect red" onclick="play('diganleQ_no')">DÍGANLE QUE NO</button>
-        <button class="btnEffect red" onclick="play('kiko')">KIKO</button>
-      </section>
-	  <section class="content-main section6 hidden">
-		<button class="btnEffect yellow" onclick="play('mundial/ECU01')">ECU01</button>
-		<button class="btnEffect blue" onclick="play('mundial/ECU02')">ECU02</button>
-		<button class="btnEffect red" onclick="play('mundial/ECU03')">ECU03</button>
-		<button class="btnEffect blue" onclick="play('mundial/ECU04')">ECU04</button>
-		<button class="btnEffect yellow" onclick="play('mundial/ECU05')">ECU05</button>
-    <button class="btnEffect green" onclick="play('mundial/FF10')">FF10</button>
-		<button class="btnEffect red" onclick="play('mundial/FF26')">FF26</button>
-		<button class="btnEffect green" onclick="play('silbato')">SILBATO</button>
-		<button class="btnEffect yellow" onclick="play('aura')">AURA</button>
       </section>
     </main>
-    <nav> 
-      <section class="cont_nav">        
-        <ul>
-          <li class="select-tab bg-blue-200 li1">ALL</li>
-          <li class="select-tab music li2">RESPUESTAS</li>
-          <li class="select-tab music li3">EFECTOS</li>
-          <li class="select-tab music li4">TRANSICIONES</li>
-          <li class="select-tab music li5">NO_TE_VAYAS</li>
-        </ul>
-      </section> 
-      </nav>
 </section>
   <script src="./js/app.js"></script>
 </body>
